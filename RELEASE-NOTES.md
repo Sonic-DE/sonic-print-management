@@ -8,4 +8,4 @@ No SonicDE-specific changes in this release; it brings the package up to date wi
 
 ## 6.8.0 (2026-10-20)
 
-- Behind the scenes: updated to build against SonicDE 6.8.0 and a version number update.
+No SonicDE-specific changes in this release; it brings the package up to date with upstream.
