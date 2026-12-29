@@ -219,6 +219,7 @@
   </categories>
   <icon type="stock">printer</icon>
   <releases>
+    <release version="6.8.4" date="2026-12-29"/>
     <release version="6.7.5" date="2026-09-08"/>
     <release version="6.7.4" date="2026-08-04"/>
     <release version="6.7.3" date="2026-07-14"/>
